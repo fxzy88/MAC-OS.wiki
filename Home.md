@@ -3,7 +3,7 @@
 
 ***
 
-* [GoAgent](https://github.com/fxzy88/GoAgent/wiki)
+* [主页](https://github.com/fxzy88/GoAgent/wiki)
 * [Firefox](https://github.com/fxzy88/Firefox/wiki)
 * [Shadowsocks](https://github.com/fxzy88/Shadowsocks/wiki/Shadowsocks)
 * [XX-net](https://github.com/XX-net/XX-Net/wiki)
