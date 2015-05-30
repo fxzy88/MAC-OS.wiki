@@ -18,4 +18,4 @@
 ![github](https://lh3.googleusercontent.com/-W4CtImg0yPc/VWk1AxcOXbI/AAAAAAAAAWU/-zsx2LpZYkA/w523-h232-no/68747470733a2f2f716e796365712e626c333330312e6c69766566696c6573746f72652e636f6d2f79326d71314b705f784f5563354c66676a6b4949742d31784361444c52507a49705568356c5a5376373633316a483176414d48566d49574a2d776b30686.png)
 
 
-## 注意：如果打开一些https链接出现<安全证书不受信任>的情况，只需要导入goagnt文件夹下的CA.crt证书就可以解决此问题。
+## 注意：如果打开一些https链接出现<安全证书不受信任>的情况，只需要导入goagnt文件夹下的CA.crt证书就可以解决此问题。方法[点这](https://github.com/fxzy88/MAC-OS/wiki/%E5%AF%BC%E5%85%A5%E8%AF%81%E4%B9%A6)
