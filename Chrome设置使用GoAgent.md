@@ -1,7 +1,7 @@
 * 首先你的MAC系统已经安装了chrome，如果没有，请自行安装。
 * 安装SwitchySharp扩展：方法[点这](https://github.com/fxzy88/GoAgent/wiki/Proxy-SwitchySharp)
 * 选择代理模式：点一下chrome右上角的地球图标，下拉菜单有几种代理模式，点一下【自动切换模式】，建议在一般情况下使用这种模式，比较方便自定义。
-* [下载](https://github.com/fxzy88/GoAgent/wiki/GoAgent%E5%AE%A2%E6%88%B7%E7%AB%AF)和运行goagnt
+* 下载和运行goagnt：链接: http://pan.baidu.com/s/1bnhNUA7 密码: khrw
 * 解压goagnt：下载后解压出来，解压的时候选择【解压到当前的文件夹】这样的操作，因为压缩包内已经包含goagnt这个文件夹，确保打开goagnt文件夹就能看见里面的十个文件，然后把goagnt文件夹拖拽到如下图位置，确认路径没有错误（下图左边的红箭头所指的地方写的名字是aa，这个在你那里可能是别的名字，只要认准是那个”小房子“的图标就行。
 
 
